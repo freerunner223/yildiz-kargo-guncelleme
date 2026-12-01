@@ -1,0 +1,5 @@
+{
+  "osrm": "https://router.project-osrm.org",
+  "valhalla": "https://valhalla1.openstreetmap.de",
+  "nominatim": "https://nominatim.openstreetmap.org"
+}
